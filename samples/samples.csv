@@ -1,0 +1,8 @@
+image_id,label,display_name,image_path,dx,dx_type,age,sex,localization,split
+ISIC_0024329,akiec,Actinic keratoses / intraepithelial carcinoma,samples/ISIC_0024329.jpg,akiec,histopathology,75.0,female,Lower extremity,train
+ISIC_0024331,bcc,Basal cell carcinoma,samples/ISIC_0024331.jpg,bcc,histopathology,65.0,male,Lower extremity,train
+ISIC_0024312,bkl,Benign keratosis-like lesion,samples/ISIC_0024312.jpg,bkl,histopathology,75.0,male,Lower extremity,test
+ISIC_0024318,df,Dermatofibroma,samples/ISIC_0024318.jpg,df,single image expert consensus,65.0,female,Lower extremity,val
+ISIC_0024310,mel,Melanoma,samples/ISIC_0024310.jpg,mel,histopathology,60.0,male,Trunk,train
+ISIC_0024306,nv,Melanocytic nevus,samples/ISIC_0024306.jpg,nv,serial imaging showing no change,45.0,male,Trunk,train
+ISIC_0024370,vasc,Vascular lesion,samples/ISIC_0024370.jpg,vasc,single image expert consensus,55.0,male,Trunk,train

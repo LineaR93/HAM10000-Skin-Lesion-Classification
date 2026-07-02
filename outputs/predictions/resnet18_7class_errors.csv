@@ -1,0 +1,284 @@
+lesion_id,image_id,dx,dx_type,age,sex,localization,label,image_path,split,true_label,predicted_label,confidence,error_type
+IL_3471258,ISIC_0024312,bkl,histopathology,75.0,male,Lower extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0024312.jpg,test,bkl,nv,0.51673174,misclassified_bkl_as_nv
+IL_5307158,ISIC_0024351,mel,histopathology,70.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0024351.jpg,test,mel,nv,0.9477791,misclassified_mel_as_nv
+IL_9086281,ISIC_0024431,bcc,histopathology,45.0,male,Head and neck,bcc,data/raw/HAM10000_images_part_1/ISIC_0024431.jpg,test,bcc,bkl,0.6745356,misclassified_bcc_as_bkl
+IL_1672511,ISIC_0024441,nv,histopathology,45.0,female,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0024441.jpg,test,nv,mel,0.62803274,misclassified_nv_as_mel
+IL_3049913,ISIC_0024480,nv,histopathology,60.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0024480.jpg,test,nv,mel,0.73000014,misclassified_nv_as_mel
+IL_4419880,ISIC_0024515,bcc,histopathology,65.0,male,Trunk,bcc,data/raw/HAM10000_images_part_1/ISIC_0024515.jpg,test,bcc,mel,0.64951086,misclassified_bcc_as_mel
+IL_3439510,ISIC_0024566,nv,histopathology,50.0,male,Head and neck,nv,data/raw/HAM10000_images_part_1/ISIC_0024566.jpg,test,nv,bcc,0.89628303,misclassified_nv_as_bcc
+IL_8526755,ISIC_0024624,mel,histopathology,75.0,female,Head and neck,mel,data/raw/HAM10000_images_part_1/ISIC_0024624.jpg,test,mel,bkl,0.950201,misclassified_mel_as_bkl
+IL_1892671,ISIC_0024657,nv,histopathology,60.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0024657.jpg,test,nv,mel,0.89067584,misclassified_nv_as_mel
+IL_4185194,ISIC_0024675,mel,histopathology,65.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0024675.jpg,test,mel,nv,0.93365705,misclassified_mel_as_nv
+IL_6734065,ISIC_0024708,bkl,histopathology,80.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0024708.jpg,test,bkl,nv,0.6836698,misclassified_bkl_as_nv
+IL_6186704,ISIC_0024709,bkl,histopathology,65.0,female,Upper extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0024709.jpg,test,bkl,mel,0.3526027,misclassified_bkl_as_mel
+IL_2050193,ISIC_0024756,mel,histopathology,60.0,male,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0024756.jpg,test,mel,akiec,0.8934503,misclassified_mel_as_akiec
+IL_8790016,ISIC_0024800,akiec,histopathology,50.0,male,Trunk,akiec,data/raw/HAM10000_images_part_1/ISIC_0024800.jpg,test,akiec,bkl,0.88536626,misclassified_akiec_as_bkl
+IL_9186164,ISIC_0024813,nv,histopathology,30.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0024813.jpg,test,nv,mel,0.756697,misclassified_nv_as_mel
+IL_9118795,ISIC_0024881,bkl,histopathology,65.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0024881.jpg,test,bkl,bcc,0.5449162,misclassified_bkl_as_bcc
+IL_2548479,ISIC_0024923,akiec,histopathology,75.0,female,Lower extremity,akiec,data/raw/HAM10000_images_part_1/ISIC_0024923.jpg,test,akiec,bcc,0.44249073,misclassified_akiec_as_bcc
+IL_8930899,ISIC_0024948,akiec,histopathology,55.0,female,Head and neck,akiec,data/raw/HAM10000_images_part_1/ISIC_0024948.jpg,test,akiec,bkl,0.9450531,misclassified_akiec_as_bkl
+IL_5235059,ISIC_0024969,nv,histopathology,30.0,female,Upper extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0024969.jpg,test,nv,mel,0.8792145,misclassified_nv_as_mel
+IL_6805823,ISIC_0024996,nv,histopathology,15.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0024996.jpg,test,nv,bkl,0.7339393,misclassified_nv_as_bkl
+IL_7051230,ISIC_0025027,nv,histopathology,45.0,female,Head and neck,nv,data/raw/HAM10000_images_part_1/ISIC_0025027.jpg,test,nv,bcc,0.8752114,misclassified_nv_as_bcc
+IL_3439510,ISIC_0025112,nv,histopathology,50.0,male,Head and neck,nv,data/raw/HAM10000_images_part_1/ISIC_0025112.jpg,test,nv,bcc,0.65715015,misclassified_nv_as_bcc
+IL_0994137,ISIC_0025118,nv,histopathology,30.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0025118.jpg,test,nv,mel,0.6484627,misclassified_nv_as_mel
+IL_8538092,ISIC_0025136,bkl,histopathology,55.0,female,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0025136.jpg,test,bkl,nv,0.77036065,misclassified_bkl_as_nv
+IL_8705521,ISIC_0025148,nv,histopathology,35.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0025148.jpg,test,nv,bkl,0.89197683,misclassified_nv_as_bkl
+IL_6006897,ISIC_0025195,mel,histopathology,60.0,female,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0025195.jpg,test,mel,bkl,0.7646256,misclassified_mel_as_bkl
+IL_2288597,ISIC_0025235,mel,histopathology,45.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0025235.jpg,test,mel,nv,0.9310604,misclassified_mel_as_nv
+IL_8750428,ISIC_0025264,akiec,histopathology,75.0,male,Trunk,akiec,data/raw/HAM10000_images_part_1/ISIC_0025264.jpg,test,akiec,mel,0.7274333,misclassified_akiec_as_mel
+IL_9359240,ISIC_0025289,nv,histopathology,50.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0025289.jpg,test,nv,mel,0.5774264,misclassified_nv_as_mel
+IL_0231004,ISIC_0025313,mel,histopathology,35.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0025313.jpg,test,mel,nv,0.94870156,misclassified_mel_as_nv
+IL_2315755,ISIC_0025324,mel,histopathology,45.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0025324.jpg,test,mel,nv,0.9754074,misclassified_mel_as_nv
+IL_9568094,ISIC_0025376,bkl,histopathology,75.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0025376.jpg,test,bkl,nv,0.90658504,misclassified_bkl_as_nv
+IL_6735632,ISIC_0025402,nv,histopathology,70.0,male,Lower extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0025402.jpg,test,nv,bkl,0.9488771,misclassified_nv_as_bkl
+IL_1785937,ISIC_0025411,akiec,histopathology,50.0,male,Upper extremity,akiec,data/raw/HAM10000_images_part_1/ISIC_0025411.jpg,test,akiec,nv,0.48826286,misclassified_akiec_as_nv
+IL_2340268,ISIC_0025436,nv,histopathology,55.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0025436.jpg,test,nv,mel,0.5196531,misclassified_nv_as_mel
+IL_8700129,ISIC_0025472,mel,histopathology,55.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0025472.jpg,test,mel,nv,0.71253043,misclassified_mel_as_nv
+IL_6823415,ISIC_0025575,bkl,histopathology,60.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0025575.jpg,test,bkl,bcc,0.78385186,misclassified_bkl_as_bcc
+IL_6613514,ISIC_0025619,nv,histopathology,20.0,female,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0025619.jpg,test,nv,mel,0.439581,misclassified_nv_as_mel
+IL_1717455,ISIC_0025651,mel,histopathology,70.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0025651.jpg,test,mel,akiec,0.8975987,misclassified_mel_as_akiec
+IL_2204798,ISIC_0025716,bkl,histopathology,85.0,male,Head and neck,bkl,data/raw/HAM10000_images_part_1/ISIC_0025716.jpg,test,bkl,mel,0.76735365,misclassified_bkl_as_mel
+IL_7956715,ISIC_0025724,mel,histopathology,45.0,female,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0025724.jpg,test,mel,nv,0.9799831,misclassified_mel_as_nv
+IL_3567004,ISIC_0025746,bkl,histopathology,60.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0025746.jpg,test,bkl,mel,0.38689718,misclassified_bkl_as_mel
+IL_2548479,ISIC_0025790,akiec,histopathology,75.0,female,Lower extremity,akiec,data/raw/HAM10000_images_part_1/ISIC_0025790.jpg,test,akiec,nv,0.28233126,misclassified_akiec_as_nv
+IL_4185194,ISIC_0025891,mel,histopathology,65.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0025891.jpg,test,mel,nv,0.5690629,misclassified_mel_as_nv
+IL_2838583,ISIC_0025903,df,single image expert consensus,60.0,male,Trunk,df,data/raw/HAM10000_images_part_1/ISIC_0025903.jpg,test,df,nv,0.948577,misclassified_df_as_nv
+IL_2371687,ISIC_0025909,nv,histopathology,35.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0025909.jpg,test,nv,bkl,0.3277249,misclassified_nv_as_bkl
+IL_9673237,ISIC_0025973,bkl,histopathology,80.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0025973.jpg,test,bkl,mel,0.5559919,misclassified_bkl_as_mel
+IL_4853455,ISIC_0025980,df,single image expert consensus,55.0,female,Lower extremity,df,data/raw/HAM10000_images_part_1/ISIC_0025980.jpg,test,df,nv,0.98002875,misclassified_df_as_nv
+IL_2048681,ISIC_0026014,akiec,histopathology,85.0,male,Lower extremity,akiec,data/raw/HAM10000_images_part_1/ISIC_0026014.jpg,test,akiec,nv,0.83010685,misclassified_akiec_as_nv
+IL_1402222,ISIC_0026017,nv,histopathology,65.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0026017.jpg,test,nv,bkl,0.9703719,misclassified_nv_as_bkl
+IL_5205342,ISIC_0026049,nv,histopathology,30.0,female,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0026049.jpg,test,nv,mel,0.3916883,misclassified_nv_as_mel
+IL_2955049,ISIC_0026097,nv,histopathology,5.0,male,Upper extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0026097.jpg,test,nv,mel,0.96930456,misclassified_nv_as_mel
+IL_1234600,ISIC_0026103,nv,histopathology,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0026103.jpg,test,nv,mel,0.8492869,misclassified_nv_as_mel
+IL_8788883,ISIC_0026107,bkl,histopathology,35.0,female,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0026107.jpg,test,bkl,nv,0.89798415,misclassified_bkl_as_nv
+IL_8950758,ISIC_0026132,akiec,histopathology,70.0,male,Trunk,akiec,data/raw/HAM10000_images_part_1/ISIC_0026132.jpg,test,akiec,mel,0.5633998,misclassified_akiec_as_mel
+IL_4517791,ISIC_0026158,mel,histopathology,75.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0026158.jpg,test,mel,vasc,0.7151784,misclassified_mel_as_vasc
+IL_6324616,ISIC_0026177,nv,histopathology,30.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0026177.jpg,test,nv,mel,0.48456696,misclassified_nv_as_mel
+IL_6600271,ISIC_0026206,akiec,histopathology,85.0,male,Lower extremity,akiec,data/raw/HAM10000_images_part_1/ISIC_0026206.jpg,test,akiec,nv,0.821632,misclassified_akiec_as_nv
+IL_3439510,ISIC_0026226,nv,histopathology,50.0,male,Head and neck,nv,data/raw/HAM10000_images_part_1/ISIC_0026226.jpg,test,nv,bcc,0.93194973,misclassified_nv_as_bcc
+IL_6966435,ISIC_0026230,bcc,histopathology,50.0,female,Trunk,bcc,data/raw/HAM10000_images_part_1/ISIC_0026230.jpg,test,bcc,mel,0.83353084,misclassified_bcc_as_mel
+IL_2288597,ISIC_0026258,mel,histopathology,45.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0026258.jpg,test,mel,nv,0.726403,misclassified_mel_as_nv
+IL_1269235,ISIC_0026369,mel,histopathology,30.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0026369.jpg,test,mel,nv,0.74236137,misclassified_mel_as_nv
+IL_2227380,ISIC_0026374,nv,histopathology,60.0,female,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0026374.jpg,test,nv,bkl,0.940151,misclassified_nv_as_bkl
+IL_6966435,ISIC_0026395,bcc,histopathology,50.0,female,Trunk,bcc,data/raw/HAM10000_images_part_1/ISIC_0026395.jpg,test,bcc,nv,0.4263403,misclassified_bcc_as_nv
+IL_2308753,ISIC_0026456,vasc,histopathology,60.0,male,Upper extremity,vasc,data/raw/HAM10000_images_part_1/ISIC_0026456.jpg,test,vasc,bcc,0.7174332,misclassified_vasc_as_bcc
+IL_0457486,ISIC_0026492,akiec,histopathology,70.0,male,Upper extremity,akiec,data/raw/HAM10000_images_part_1/ISIC_0026492.jpg,test,akiec,mel,0.7969836,misclassified_akiec_as_mel
+IL_7956715,ISIC_0026516,mel,histopathology,45.0,female,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0026516.jpg,test,mel,nv,0.95921475,misclassified_mel_as_nv
+IL_8094053,ISIC_0026528,bcc,histopathology,70.0,male,Trunk,bcc,data/raw/HAM10000_images_part_1/ISIC_0026528.jpg,test,bcc,nv,0.8794847,misclassified_bcc_as_nv
+IL_1615908,ISIC_0026569,nv,histopathology,70.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0026569.jpg,test,nv,bcc,0.9467298,misclassified_nv_as_bcc
+IL_5844745,ISIC_0026596,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0026596.jpg,test,mel,nv,0.8520997,misclassified_mel_as_nv
+IL_9821435,ISIC_0026607,bkl,histopathology,50.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0026607.jpg,test,bkl,bcc,0.9686695,misclassified_bkl_as_bcc
+IL_6515046,ISIC_0026637,bkl,histopathology,45.0,male,Upper extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0026637.jpg,test,bkl,nv,0.9453204,misclassified_bkl_as_nv
+IL_9516573,ISIC_0026664,mel,histopathology,65.0,female,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0026664.jpg,test,mel,nv,0.510789,misclassified_mel_as_nv
+IL_0657456,ISIC_0026782,nv,histopathology,30.0,female,Lower extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0026782.jpg,test,nv,mel,0.6434413,misclassified_nv_as_mel
+IL_6410590,ISIC_0026790,bkl,single image expert consensus,55.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0026790.jpg,test,bkl,nv,0.92558825,misclassified_bkl_as_nv
+IL_5475019,ISIC_0026802,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0026802.jpg,test,mel,nv,0.7063337,misclassified_mel_as_nv
+IL_0993402,ISIC_0026835,bkl,histopathology,70.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0026835.jpg,test,bkl,nv,0.48997012,misclassified_bkl_as_nv
+IL_0811004,ISIC_0026845,bcc,histopathology,80.0,male,Trunk,bcc,data/raw/HAM10000_images_part_1/ISIC_0026845.jpg,test,bcc,mel,0.45939744,misclassified_bcc_as_mel
+IL_9363007,ISIC_0026869,nv,histopathology,50.0,female,Upper extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0026869.jpg,test,nv,vasc,0.42942157,misclassified_nv_as_vasc
+IL_6673700,ISIC_0026887,nv,histopathology,50.0,female,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0026887.jpg,test,nv,bkl,0.917773,misclassified_nv_as_bkl
+IL_8911323,ISIC_0026893,bkl,histopathology,65.0,male,Lower extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0026893.jpg,test,bkl,akiec,0.8025078,misclassified_bkl_as_akiec
+IL_4923498,ISIC_0026923,bkl,histopathology,75.0,male,Lower extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0026923.jpg,test,bkl,nv,0.8737588,misclassified_bkl_as_nv
+IL_6125955,ISIC_0026976,mel,histopathology,60.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0026976.jpg,test,mel,bkl,0.7424739,misclassified_mel_as_bkl
+IL_2315755,ISIC_0026996,mel,histopathology,45.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0026996.jpg,test,mel,nv,0.95355755,misclassified_mel_as_nv
+IL_1805209,ISIC_0027018,bkl,histopathology,45.0,female,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0027018.jpg,test,bkl,bcc,0.35565794,misclassified_bkl_as_bcc
+IL_5548198,ISIC_0027069,mel,histopathology,75.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0027069.jpg,test,mel,akiec,0.7672263,misclassified_mel_as_akiec
+IL_7057011,ISIC_0027072,nv,histopathology,20.0,male,Lower extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0027072.jpg,test,nv,bcc,0.5498611,misclassified_nv_as_bcc
+IL_7986489,ISIC_0027089,mel,histopathology,55.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0027089.jpg,test,mel,nv,0.74566334,misclassified_mel_as_nv
+IL_9943319,ISIC_0027103,nv,histopathology,15.0,female,Head and neck,nv,data/raw/HAM10000_images_part_1/ISIC_0027103.jpg,test,nv,bkl,0.54429555,misclassified_nv_as_bkl
+IL_5885963,ISIC_0027139,bkl,histopathology,65.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0027139.jpg,test,bkl,nv,0.96016824,misclassified_bkl_as_nv
+IL_3250730,ISIC_0027159,vasc,histopathology,85.0,female,Upper extremity,vasc,data/raw/HAM10000_images_part_1/ISIC_0027159.jpg,test,vasc,nv,0.74758893,misclassified_vasc_as_nv
+IL_3400741,ISIC_0027260,mel,histopathology,70.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0027260.jpg,test,mel,nv,0.59942716,misclassified_mel_as_nv
+IL_2109345,ISIC_0027360,nv,histopathology,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0027360.jpg,test,nv,mel,0.64607567,misclassified_nv_as_mel
+IL_5524725,ISIC_0027394,bkl,histopathology,75.0,male,Trunk,bkl,data/raw/HAM10000_images_part_1/ISIC_0027394.jpg,test,bkl,mel,0.46891463,misclassified_bkl_as_mel
+IL_1144077,ISIC_0027485,nv,serial imaging showing no change,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0027485.jpg,test,nv,bkl,0.50357366,misclassified_nv_as_bkl
+IL_6807752,ISIC_0027525,bcc,histopathology,75.0,male,Lower extremity,bcc,data/raw/HAM10000_images_part_1/ISIC_0027525.jpg,test,bcc,akiec,0.8919762,misclassified_bcc_as_akiec
+IL_4264589,ISIC_0027535,nv,histopathology,75.0,male,Upper extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0027535.jpg,test,nv,mel,0.6757337,misclassified_nv_as_mel
+IL_1459798,ISIC_0027552,mel,histopathology,40.0,male,Head and neck,mel,data/raw/HAM10000_images_part_1/ISIC_0027552.jpg,test,mel,nv,0.5785313,misclassified_mel_as_nv
+IL_2048295,ISIC_0027558,nv,single image expert consensus,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0027558.jpg,test,nv,bkl,0.95029086,misclassified_nv_as_bkl
+IL_9610987,ISIC_0027577,akiec,histopathology,55.0,male,Head and neck,akiec,data/raw/HAM10000_images_part_1/ISIC_0027577.jpg,test,akiec,mel,0.5713454,misclassified_akiec_as_mel
+IL_3400741,ISIC_0027604,mel,histopathology,70.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0027604.jpg,test,mel,bkl,0.6113049,misclassified_mel_as_bkl
+IL_5611968,ISIC_0027622,mel,histopathology,40.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0027622.jpg,test,mel,nv,0.8321165,misclassified_mel_as_nv
+IL_9165188,ISIC_0027706,bkl,histopathology,30.0,female,Head and neck,bkl,data/raw/HAM10000_images_part_1/ISIC_0027706.jpg,test,bkl,nv,0.5103931,misclassified_bkl_as_nv
+IL_0457486,ISIC_0027753,akiec,histopathology,70.0,male,Upper extremity,akiec,data/raw/HAM10000_images_part_1/ISIC_0027753.jpg,test,akiec,mel,0.5032357,misclassified_akiec_as_mel
+IL_3619454,ISIC_0027767,akiec,histopathology,85.0,male,Trunk,akiec,data/raw/HAM10000_images_part_1/ISIC_0027767.jpg,test,akiec,bkl,0.899228,misclassified_akiec_as_bkl
+IL_8930899,ISIC_0027829,akiec,histopathology,55.0,female,Head and neck,akiec,data/raw/HAM10000_images_part_1/ISIC_0027829.jpg,test,akiec,bkl,0.97564334,misclassified_akiec_as_bkl
+IL_4799699,ISIC_0027858,bcc,histopathology,75.0,male,Upper extremity,bcc,data/raw/HAM10000_images_part_1/ISIC_0027858.jpg,test,bcc,bkl,0.7765272,misclassified_bcc_as_bkl
+IL_6964819,ISIC_0027900,mel,histopathology,40.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0027900.jpg,test,mel,nv,0.98102355,misclassified_mel_as_nv
+IL_5434762,ISIC_0027917,nv,histopathology,35.0,male,Upper extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0027917.jpg,test,nv,mel,0.57256055,misclassified_nv_as_mel
+IL_2670694,ISIC_0028010,nv,histopathology,50.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0028010.jpg,test,nv,mel,0.9810792,misclassified_nv_as_mel
+IL_5844745,ISIC_0028056,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0028056.jpg,test,mel,bkl,0.5331676,misclassified_mel_as_bkl
+IL_9308443,ISIC_0028132,akiec,histopathology,80.0,female,Head and neck,akiec,data/raw/HAM10000_images_part_1/ISIC_0028132.jpg,test,akiec,bcc,0.9170328,misclassified_akiec_as_bcc
+IL_3250730,ISIC_0028188,vasc,histopathology,85.0,female,Upper extremity,vasc,data/raw/HAM10000_images_part_1/ISIC_0028188.jpg,test,vasc,nv,0.4897052,misclassified_vasc_as_nv
+IL_5307158,ISIC_0028225,mel,histopathology,70.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0028225.jpg,test,mel,nv,0.5484555,misclassified_mel_as_nv
+IL_5535883,ISIC_0028261,nv,histopathology,60.0,female,Upper extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0028261.jpg,test,nv,bkl,0.9204253,misclassified_nv_as_bkl
+IL_9968770,ISIC_0028306,mel,histopathology,55.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0028306.jpg,test,mel,nv,0.47089788,misclassified_mel_as_nv
+IL_1247082,ISIC_0028346,df,histopathology,65.0,female,Lower extremity,df,data/raw/HAM10000_images_part_1/ISIC_0028346.jpg,test,df,bcc,0.5953909,misclassified_df_as_bcc
+IL_3030304,ISIC_0028404,bkl,histopathology,80.0,male,Lower extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0028404.jpg,test,bkl,bcc,0.4763556,misclassified_bkl_as_bcc
+IL_0260729,ISIC_0028468,nv,histopathology,70.0,male,Lower extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0028468.jpg,test,nv,bkl,0.7636138,misclassified_nv_as_bkl
+IL_3521617,ISIC_0028528,nv,histopathology,80.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0028528.jpg,test,nv,bkl,0.4390083,misclassified_nv_as_bkl
+IL_1892671,ISIC_0028643,nv,histopathology,60.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0028643.jpg,test,nv,mel,0.9654636,misclassified_nv_as_mel
+IL_0879441,ISIC_0028706,nv,histopathology,70.0,female,Lower extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0028706.jpg,test,nv,vasc,0.92926806,misclassified_nv_as_vasc
+IL_7778558,ISIC_0028718,mel,histopathology,35.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_1/ISIC_0028718.jpg,test,mel,nv,0.96075594,misclassified_mel_as_nv
+IL_0551107,ISIC_0028760,mel,histopathology,30.0,female,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0028760.jpg,test,mel,nv,0.94988066,misclassified_mel_as_nv
+IL_2955049,ISIC_0028767,nv,histopathology,5.0,male,Upper extremity,nv,data/raw/HAM10000_images_part_1/ISIC_0028767.jpg,test,nv,bcc,0.3325528,misclassified_nv_as_bcc
+IL_2371687,ISIC_0028831,nv,histopathology,35.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0028831.jpg,test,nv,mel,0.7877827,misclassified_nv_as_mel
+IL_9544180,ISIC_0028860,mel,histopathology,65.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0028860.jpg,test,mel,nv,0.50105834,misclassified_mel_as_nv
+IL_1842020,ISIC_0028878,mel,histopathology,55.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0028878.jpg,test,mel,bkl,0.8481927,misclassified_mel_as_bkl
+IL_6896803,ISIC_0029013,mel,histopathology,45.0,female,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0029013.jpg,test,mel,nv,0.9670758,misclassified_mel_as_nv
+IL_5533788,ISIC_0029040,bkl,histopathology,40.0,male,Head and neck,bkl,data/raw/HAM10000_images_part_1/ISIC_0029040.jpg,test,bkl,bcc,0.5833776,misclassified_bkl_as_bcc
+IL_1655071,ISIC_0029046,nv,histopathology,65.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0029046.jpg,test,nv,mel,0.89467806,misclassified_nv_as_mel
+IL_5475019,ISIC_0029056,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_1/ISIC_0029056.jpg,test,mel,nv,0.93195844,misclassified_mel_as_nv
+IL_2308172,ISIC_0029067,akiec,histopathology,65.0,male,Upper extremity,akiec,data/raw/HAM10000_images_part_1/ISIC_0029067.jpg,test,akiec,mel,0.37667856,misclassified_akiec_as_mel
+IL_8596814,ISIC_0029082,bcc,histopathology,85.0,female,Trunk,bcc,data/raw/HAM10000_images_part_1/ISIC_0029082.jpg,test,bcc,akiec,0.54355186,misclassified_bcc_as_akiec
+IL_8419500,ISIC_0029163,mel,histopathology,80.0,male,Head and neck,mel,data/raw/HAM10000_images_part_1/ISIC_0029163.jpg,test,mel,bkl,0.96434814,misclassified_mel_as_bkl
+IL_1402222,ISIC_0029252,nv,histopathology,65.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0029252.jpg,test,nv,bkl,0.9577382,misclassified_nv_as_bkl
+IL_9602288,ISIC_0029257,nv,histopathology,70.0,male,Trunk,nv,data/raw/HAM10000_images_part_1/ISIC_0029257.jpg,test,nv,mel,0.8220183,misclassified_nv_as_mel
+IL_6515046,ISIC_0029301,bkl,histopathology,45.0,male,Upper extremity,bkl,data/raw/HAM10000_images_part_1/ISIC_0029301.jpg,test,bkl,nv,0.96013373,misclassified_bkl_as_nv
+IL_9359496,ISIC_0029358,bkl,histopathology,85.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0029358.jpg,test,bkl,mel,0.9318451,misclassified_bkl_as_mel
+IL_9308443,ISIC_0029362,akiec,histopathology,80.0,female,Head and neck,akiec,data/raw/HAM10000_images_part_2/ISIC_0029362.jpg,test,akiec,bcc,0.9501831,misclassified_akiec_as_bcc
+IL_3400741,ISIC_0029434,mel,histopathology,70.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0029434.jpg,test,mel,nv,0.77730995,misclassified_mel_as_nv
+IL_5535883,ISIC_0029452,nv,histopathology,60.0,female,Upper extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0029452.jpg,test,nv,mel,0.66943324,misclassified_nv_as_mel
+IL_0703698,ISIC_0029472,bkl,histopathology,65.0,male,Upper extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0029472.jpg,test,bkl,nv,0.96385837,misclassified_bkl_as_nv
+IL_5943338,ISIC_0029495,mel,histopathology,70.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0029495.jpg,test,mel,nv,0.927569,misclassified_mel_as_nv
+IL_7270054,ISIC_0029502,mel,histopathology,50.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0029502.jpg,test,mel,nv,0.9252339,misclassified_mel_as_nv
+IL_5533788,ISIC_0029588,bkl,histopathology,40.0,male,Head and neck,bkl,data/raw/HAM10000_images_part_2/ISIC_0029588.jpg,test,bkl,bcc,0.44368008,misclassified_bkl_as_bcc
+IL_8419500,ISIC_0029630,mel,histopathology,80.0,male,Head and neck,mel,data/raw/HAM10000_images_part_2/ISIC_0029630.jpg,test,mel,bkl,0.9138188,misclassified_mel_as_bkl
+IL_4799699,ISIC_0029647,bcc,histopathology,75.0,male,Upper extremity,bcc,data/raw/HAM10000_images_part_2/ISIC_0029647.jpg,test,bcc,bkl,0.73162746,misclassified_bcc_as_bkl
+IL_0703698,ISIC_0029682,bkl,histopathology,65.0,male,Upper extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0029682.jpg,test,bkl,nv,0.6892227,misclassified_bkl_as_nv
+IL_3214039,ISIC_0029726,mel,histopathology,75.0,male,Head and neck,mel,data/raw/HAM10000_images_part_2/ISIC_0029726.jpg,test,mel,bkl,0.95604354,misclassified_mel_as_bkl
+IL_2670694,ISIC_0029735,nv,histopathology,50.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0029735.jpg,test,nv,mel,0.9660578,misclassified_nv_as_mel
+IL_9787879,ISIC_0029749,nv,histopathology,75.0,male,Lower extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0029749.jpg,test,nv,bkl,0.686751,misclassified_nv_as_bkl
+IL_9118795,ISIC_0029764,bkl,histopathology,65.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0029764.jpg,test,bkl,bcc,0.4993325,misclassified_bkl_as_bcc
+IL_6617942,ISIC_0029794,nv,single image expert consensus,50.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0029794.jpg,test,nv,bkl,0.9428666,misclassified_nv_as_bkl
+IL_9247106,ISIC_0029830,akiec,histopathology,60.0,male,Head and neck,akiec,data/raw/HAM10000_images_part_2/ISIC_0029830.jpg,test,akiec,bkl,0.4005412,misclassified_akiec_as_bkl
+IL_0769510,ISIC_0029843,mel,histopathology,70.0,male,Head and neck,mel,data/raw/HAM10000_images_part_2/ISIC_0029843.jpg,test,mel,nv,0.9166494,misclassified_mel_as_nv
+IL_6417854,ISIC_0029857,bcc,histopathology,55.0,female,Trunk,bcc,data/raw/HAM10000_images_part_2/ISIC_0029857.jpg,test,bcc,nv,0.94600004,misclassified_bcc_as_nv
+IL_3521617,ISIC_0029945,nv,histopathology,80.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0029945.jpg,test,nv,bkl,0.8982975,misclassified_nv_as_bkl
+IL_8095223,ISIC_0030008,nv,histopathology,30.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0030008.jpg,test,nv,mel,0.9327676,misclassified_nv_as_mel
+IL_3686411,ISIC_0030151,nv,histopathology,65.0,female,Upper extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0030151.jpg,test,nv,bkl,0.5724619,misclassified_nv_as_bkl
+IL_5106915,ISIC_0030187,mel,histopathology,35.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0030187.jpg,test,mel,bkl,0.94143766,misclassified_mel_as_bkl
+IL_2261354,ISIC_0030188,bkl,histopathology,80.0,male,Upper extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0030188.jpg,test,bkl,mel,0.8063829,misclassified_bkl_as_mel
+IL_9943319,ISIC_0030194,nv,histopathology,15.0,female,Head and neck,nv,data/raw/HAM10000_images_part_2/ISIC_0030194.jpg,test,nv,mel,0.87168396,misclassified_nv_as_mel
+IL_9602288,ISIC_0030225,nv,histopathology,70.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0030225.jpg,test,nv,mel,0.62659234,misclassified_nv_as_mel
+IL_5311441,ISIC_0030244,df,histopathology,50.0,male,Lower extremity,df,data/raw/HAM10000_images_part_2/ISIC_0030244.jpg,test,df,mel,0.66410536,misclassified_df_as_mel
+IL_5943338,ISIC_0030255,mel,histopathology,70.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0030255.jpg,test,mel,nv,0.959255,misclassified_mel_as_nv
+IL_4264589,ISIC_0030260,nv,histopathology,75.0,male,Upper extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0030260.jpg,test,nv,mel,0.35413915,misclassified_nv_as_mel
+IL_8110032,ISIC_0030319,bkl,histopathology,85.0,female,Upper extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0030319.jpg,test,bkl,mel,0.9554685,misclassified_bkl_as_mel
+IL_5680130,ISIC_0030341,akiec,histopathology,70.0,female,Trunk,akiec,data/raw/HAM10000_images_part_2/ISIC_0030341.jpg,test,akiec,bcc,0.87836015,misclassified_akiec_as_bcc
+IL_1809823,ISIC_0030344,akiec,histopathology,55.0,female,Head and neck,akiec,data/raw/HAM10000_images_part_2/ISIC_0030344.jpg,test,akiec,mel,0.9271693,misclassified_akiec_as_mel
+IL_3030304,ISIC_0030372,bkl,histopathology,80.0,male,Lower extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0030372.jpg,test,bkl,bcc,0.8860243,misclassified_bkl_as_bcc
+IL_7057011,ISIC_0030378,nv,histopathology,20.0,male,Lower extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0030378.jpg,test,nv,bcc,0.5460669,misclassified_nv_as_bcc
+IL_9409114,ISIC_0030384,nv,single image expert consensus,10.0,male,Upper extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0030384.jpg,test,nv,bkl,0.95878375,misclassified_nv_as_bkl
+IL_0095545,ISIC_0030391,mel,histopathology,50.0,female,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0030391.jpg,test,mel,nv,0.95828694,misclassified_mel_as_nv
+IL_2810010,ISIC_0030451,nv,histopathology,85.0,male,Lower extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0030451.jpg,test,nv,mel,0.35456744,misclassified_nv_as_mel
+IL_1269235,ISIC_0030521,mel,histopathology,30.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0030521.jpg,test,mel,nv,0.9006113,misclassified_mel_as_nv
+IL_3135630,ISIC_0030532,nv,histopathology,60.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0030532.jpg,test,nv,mel,0.81672174,misclassified_nv_as_mel
+IL_2810010,ISIC_0030674,nv,histopathology,85.0,male,Lower extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0030674.jpg,test,nv,akiec,0.3313897,misclassified_nv_as_akiec
+IL_1953085,ISIC_0030693,nv,single image expert consensus,40.0,male,Head and neck,nv,data/raw/HAM10000_images_part_2/ISIC_0030693.jpg,test,nv,bkl,0.92464757,misclassified_nv_as_bkl
+IL_8251759,ISIC_0030706,bkl,histopathology,85.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0030706.jpg,test,bkl,nv,0.58133924,misclassified_bkl_as_nv
+IL_8928826,ISIC_0030744,bkl,histopathology,85.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0030744.jpg,test,bkl,nv,0.8165319,misclassified_bkl_as_nv
+IL_7778558,ISIC_0030747,mel,histopathology,35.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0030747.jpg,test,mel,nv,0.9021118,misclassified_mel_as_nv
+IL_5777656,ISIC_0030821,akiec,histopathology,75.0,male,Head and neck,akiec,data/raw/HAM10000_images_part_2/ISIC_0030821.jpg,test,akiec,bkl,0.90041286,misclassified_akiec_as_bkl
+IL_9673237,ISIC_0031078,bkl,histopathology,80.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0031078.jpg,test,bkl,mel,0.56297576,misclassified_bkl_as_mel
+IL_9210046,ISIC_0031118,mel,histopathology,75.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0031118.jpg,test,mel,bkl,0.8818183,misclassified_mel_as_bkl
+IL_3290912,ISIC_0031125,bkl,single image expert consensus,60.0,female,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0031125.jpg,test,bkl,nv,0.66853935,misclassified_bkl_as_nv
+IL_2048295,ISIC_0031127,nv,single image expert consensus,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031127.jpg,test,nv,mel,0.87310576,misclassified_nv_as_mel
+IL_6823415,ISIC_0031168,bkl,histopathology,60.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0031168.jpg,test,bkl,bcc,0.9594754,misclassified_bkl_as_bcc
+IL_5533788,ISIC_0031181,bkl,histopathology,40.0,male,Head and neck,bkl,data/raw/HAM10000_images_part_2/ISIC_0031181.jpg,test,bkl,nv,0.5007141,misclassified_bkl_as_nv
+IL_6775352,ISIC_0031233,mel,histopathology,45.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0031233.jpg,test,mel,nv,0.6585582,misclassified_mel_as_nv
+IL_2227380,ISIC_0031238,nv,histopathology,60.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031238.jpg,test,nv,bkl,0.97496915,misclassified_nv_as_bkl
+IL_3521644,ISIC_0031253,bkl,single image expert consensus,60.0,male,Upper extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0031253.jpg,test,bkl,nv,0.94598705,misclassified_bkl_as_nv
+IL_1247082,ISIC_0031344,df,histopathology,65.0,female,Lower extremity,df,data/raw/HAM10000_images_part_2/ISIC_0031344.jpg,test,df,akiec,0.51734126,misclassified_df_as_akiec
+IL_9563257,ISIC_0031372,df,single image expert consensus,50.0,male,Lower extremity,df,data/raw/HAM10000_images_part_2/ISIC_0031372.jpg,test,df,mel,0.42511746,misclassified_df_as_mel
+IL_9686663,ISIC_0031378,bcc,histopathology,55.0,female,Lower extremity,bcc,data/raw/HAM10000_images_part_2/ISIC_0031378.jpg,test,bcc,nv,0.77914184,misclassified_bcc_as_nv
+IL_5244606,ISIC_0031380,nv,histopathology,60.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031380.jpg,test,nv,mel,0.35242888,misclassified_nv_as_mel
+IL_1615908,ISIC_0031404,nv,histopathology,70.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031404.jpg,test,nv,bcc,0.8657342,misclassified_nv_as_bcc
+IL_7778558,ISIC_0031417,mel,histopathology,35.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0031417.jpg,test,mel,nv,0.964028,misclassified_mel_as_nv
+IL_4419880,ISIC_0031450,bcc,histopathology,65.0,male,Trunk,bcc,data/raw/HAM10000_images_part_2/ISIC_0031450.jpg,test,bcc,bkl,0.905277,misclassified_bcc_as_bkl
+IL_9673237,ISIC_0031464,bkl,histopathology,80.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0031464.jpg,test,bkl,mel,0.93492115,misclassified_bkl_as_mel
+IL_9968770,ISIC_0031494,mel,histopathology,55.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0031494.jpg,test,mel,bkl,0.6130251,misclassified_mel_as_bkl
+IL_5226657,ISIC_0031529,mel,histopathology,40.0,female,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0031529.jpg,test,mel,nv,0.9569649,misclassified_mel_as_nv
+IL_8700129,ISIC_0031554,mel,histopathology,55.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0031554.jpg,test,mel,nv,0.877512,misclassified_mel_as_nv
+IL_3672233,ISIC_0031592,nv,histopathology,55.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031592.jpg,test,nv,bkl,0.54010093,misclassified_nv_as_bkl
+IL_3672233,ISIC_0031615,nv,histopathology,55.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031615.jpg,test,nv,bkl,0.9661362,misclassified_nv_as_bkl
+IL_9487498,ISIC_0031617,nv,histopathology,55.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031617.jpg,test,nv,mel,0.49289316,misclassified_nv_as_mel
+IL_1574441,ISIC_0031702,bkl,histopathology,70.0,male,Head and neck,bkl,data/raw/HAM10000_images_part_2/ISIC_0031702.jpg,test,bkl,nv,0.511543,misclassified_bkl_as_nv
+IL_7242669,ISIC_0031713,nv,histopathology,60.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031713.jpg,test,nv,mel,0.78691494,misclassified_nv_as_mel
+IL_9359496,ISIC_0031766,bkl,histopathology,85.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0031766.jpg,test,bkl,mel,0.86959183,misclassified_bkl_as_mel
+IL_1823396,ISIC_0031794,nv,histopathology,85.0,male,Upper extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0031794.jpg,test,nv,mel,0.9649678,misclassified_nv_as_mel
+IL_4671230,ISIC_0031958,mel,histopathology,85.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0031958.jpg,test,mel,nv,0.49412104,misclassified_mel_as_nv
+IL_6117786,ISIC_0031977,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0031977.jpg,test,mel,nv,0.9837707,misclassified_mel_as_nv
+IL_2977293,ISIC_0031991,nv,histopathology,55.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0031991.jpg,test,nv,bkl,0.93813545,misclassified_nv_as_bkl
+IL_7242669,ISIC_0032027,nv,histopathology,60.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0032027.jpg,test,nv,bkl,0.8214343,misclassified_nv_as_bkl
+IL_7051230,ISIC_0032090,nv,histopathology,45.0,female,Head and neck,nv,data/raw/HAM10000_images_part_2/ISIC_0032090.jpg,test,nv,bcc,0.9413029,misclassified_nv_as_bcc
+IL_3240150,ISIC_0032102,nv,single image expert consensus,30.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0032102.jpg,test,nv,bkl,0.82254195,misclassified_nv_as_bkl
+IL_7924565,ISIC_0032135,akiec,histopathology,65.0,female,Head and neck,akiec,data/raw/HAM10000_images_part_2/ISIC_0032135.jpg,test,akiec,bkl,0.4801031,misclassified_akiec_as_bkl
+IL_4463093,ISIC_0032203,akiec,histopathology,60.0,female,Lower extremity,akiec,data/raw/HAM10000_images_part_2/ISIC_0032203.jpg,test,akiec,bcc,0.94712055,misclassified_akiec_as_bcc
+IL_8535894,ISIC_0032214,mel,histopathology,70.0,male,Head and neck,mel,data/raw/HAM10000_images_part_2/ISIC_0032214.jpg,test,mel,bkl,0.40683952,misclassified_mel_as_bkl
+IL_9480945,ISIC_0032222,bcc,histopathology,65.0,male,Trunk,bcc,data/raw/HAM10000_images_part_2/ISIC_0032222.jpg,test,bcc,bkl,0.5326667,misclassified_bcc_as_bkl
+IL_5475019,ISIC_0032232,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0032232.jpg,test,mel,nv,0.49611616,misclassified_mel_as_nv
+IL_5844745,ISIC_0032245,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0032245.jpg,test,mel,nv,0.97687155,misclassified_mel_as_nv
+IL_8808528,ISIC_0032331,mel,histopathology,80.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0032331.jpg,test,mel,bkl,0.6267965,misclassified_mel_as_bkl
+IL_6691380,ISIC_0032405,nv,histopathology,35.0,female,Upper extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0032405.jpg,test,nv,mel,0.47842988,misclassified_nv_as_mel
+IL_8379562,ISIC_0032412,nv,histopathology,75.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0032412.jpg,test,nv,mel,0.7417319,misclassified_nv_as_mel
+IL_3248533,ISIC_0032414,bcc,histopathology,75.0,female,Lower extremity,bcc,data/raw/HAM10000_images_part_2/ISIC_0032414.jpg,test,bcc,bkl,0.92916507,misclassified_bcc_as_bkl
+IL_5307158,ISIC_0032425,mel,histopathology,70.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0032425.jpg,test,mel,nv,0.9515812,misclassified_mel_as_nv
+IL_3537655,ISIC_0032559,mel,histopathology,45.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0032559.jpg,test,mel,nv,0.42508548,misclassified_mel_as_nv
+IL_1075740,ISIC_0032624,mel,histopathology,70.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0032624.jpg,test,mel,nv,0.9301953,misclassified_mel_as_nv
+IL_8887845,ISIC_0032633,nv,histopathology,25.0,male,Head and neck,nv,data/raw/HAM10000_images_part_2/ISIC_0032633.jpg,test,nv,bkl,0.38349605,misclassified_nv_as_bkl
+IL_2238900,ISIC_0032634,nv,single image expert consensus,40.0,female,,nv,data/raw/HAM10000_images_part_2/ISIC_0032634.jpg,test,nv,bkl,0.91411686,misclassified_nv_as_bkl
+IL_1442151,ISIC_0032667,nv,histopathology,35.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0032667.jpg,test,nv,mel,0.57830876,misclassified_nv_as_mel
+IL_0550268,ISIC_0032671,nv,histopathology,70.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0032671.jpg,test,nv,mel,0.6051872,misclassified_nv_as_mel
+IL_8647582,ISIC_0032732,bkl,histopathology,55.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0032732.jpg,test,bkl,nv,0.77966017,misclassified_bkl_as_nv
+IL_1300499,ISIC_0032766,mel,histopathology,55.0,male,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0032766.jpg,test,mel,nv,0.6894862,misclassified_mel_as_nv
+IL_8647582,ISIC_0032778,bkl,histopathology,55.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0032778.jpg,test,bkl,nv,0.9715755,misclassified_bkl_as_nv
+IL_2721473,ISIC_0032812,mel,histopathology,50.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0032812.jpg,test,mel,nv,0.9616034,misclassified_mel_as_nv
+IL_9184351,ISIC_0032821,nv,histopathology,70.0,female,Lower extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0032821.jpg,test,nv,mel,0.6526026,misclassified_nv_as_mel
+IL_6481065,ISIC_0032822,nv,histopathology,40.0,female,Lower extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0032822.jpg,test,nv,mel,0.55081373,misclassified_nv_as_mel
+IL_8229395,ISIC_0032845,mel,histopathology,70.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0032845.jpg,test,mel,nv,0.94856983,misclassified_mel_as_nv
+IL_0074369,ISIC_0032869,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0032869.jpg,test,mel,akiec,0.49744907,misclassified_mel_as_akiec
+IL_8079402,ISIC_0032984,mel,histopathology,70.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0032984.jpg,test,mel,bcc,0.9560355,misclassified_mel_as_bcc
+IL_7361410,ISIC_0032992,nv,histopathology,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0032992.jpg,test,nv,mel,0.8561246,misclassified_nv_as_mel
+IL_8142572,ISIC_0033009,nv,histopathology,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033009.jpg,test,nv,mel,0.4831573,misclassified_nv_as_mel
+IL_8717683,ISIC_0033132,nv,single image expert consensus,55.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033132.jpg,test,nv,mel,0.7761301,misclassified_nv_as_mel
+IL_3393264,ISIC_0033343,nv,histopathology,35.0,female,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033343.jpg,test,nv,df,0.7003877,misclassified_nv_as_df
+IL_4922531,ISIC_0033362,mel,histopathology,85.0,female,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0033362.jpg,test,mel,nv,0.9551673,misclassified_mel_as_nv
+IL_0041758,ISIC_0033368,mel,histopathology,40.0,female,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0033368.jpg,test,mel,nv,0.6209836,misclassified_mel_as_nv
+IL_3295228,ISIC_0033402,nv,histopathology,45.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033402.jpg,test,nv,mel,0.40676582,misclassified_nv_as_mel
+IL_9641430,ISIC_0033431,mel,histopathology,65.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0033431.jpg,test,mel,vasc,0.7201346,misclassified_mel_as_vasc
+IL_0432586,ISIC_0033434,nv,histopathology,70.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033434.jpg,test,nv,bkl,0.7144459,misclassified_nv_as_bkl
+IL_1907886,ISIC_0033447,nv,histopathology,20.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033447.jpg,test,nv,mel,0.6055375,misclassified_nv_as_mel
+IL_4987655,ISIC_0033454,mel,histopathology,75.0,male,Head and neck,mel,data/raw/HAM10000_images_part_2/ISIC_0033454.jpg,test,mel,bkl,0.50541466,misclassified_mel_as_bkl
+IL_8647582,ISIC_0033466,bkl,histopathology,55.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0033466.jpg,test,bkl,nv,0.9626314,misclassified_bkl_as_nv
+IL_0074369,ISIC_0033524,mel,histopathology,85.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0033524.jpg,test,mel,bkl,0.32776242,misclassified_mel_as_bkl
+IL_5527928,ISIC_0033568,mel,histopathology,45.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0033568.jpg,test,mel,nv,0.9621709,misclassified_mel_as_nv
+IL_6972994,ISIC_0033576,bkl,histopathology,85.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0033576.jpg,test,bkl,mel,0.6210519,misclassified_bkl_as_mel
+IL_6972994,ISIC_0033582,bkl,histopathology,85.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0033582.jpg,test,bkl,nv,0.59683645,misclassified_bkl_as_nv
+IL_5527928,ISIC_0033607,mel,histopathology,45.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0033607.jpg,test,mel,nv,0.93253577,misclassified_mel_as_nv
+IL_1907886,ISIC_0033639,nv,histopathology,20.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033639.jpg,test,nv,mel,0.75352716,misclassified_nv_as_mel
+IL_6887782,ISIC_0033653,mel,histopathology,70.0,female,Head and neck,mel,data/raw/HAM10000_images_part_2/ISIC_0033653.jpg,test,mel,bkl,0.52201813,misclassified_mel_as_bkl
+IL_8229395,ISIC_0033662,mel,histopathology,70.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0033662.jpg,test,mel,nv,0.767261,misclassified_mel_as_nv
+IL_6007909,ISIC_0033677,bkl,histopathology,60.0,female,Lower extremity,bkl,data/raw/HAM10000_images_part_2/ISIC_0033677.jpg,test,bkl,nv,0.7848904,misclassified_bkl_as_nv
+IL_4563782,ISIC_0033680,nv,histopathology,60.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033680.jpg,test,nv,mel,0.6908291,misclassified_nv_as_mel
+IL_1558479,ISIC_0033691,bkl,histopathology,75.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0033691.jpg,test,bkl,mel,0.75100684,misclassified_bkl_as_mel
+IL_6331413,ISIC_0033715,nv,histopathology,25.0,female,Upper extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0033715.jpg,test,nv,bkl,0.49995208,misclassified_nv_as_bkl
+IL_7361410,ISIC_0033759,nv,histopathology,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033759.jpg,test,nv,mel,0.8925156,misclassified_nv_as_mel
+IL_2244865,ISIC_0033789,nv,histopathology,35.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033789.jpg,test,nv,mel,0.68384445,misclassified_nv_as_mel
+IL_6887782,ISIC_0033812,mel,histopathology,70.0,female,Head and neck,mel,data/raw/HAM10000_images_part_2/ISIC_0033812.jpg,test,mel,nv,0.50540465,misclassified_mel_as_nv
+IL_1558479,ISIC_0033910,bkl,histopathology,75.0,male,Trunk,bkl,data/raw/HAM10000_images_part_2/ISIC_0033910.jpg,test,bkl,mel,0.7165806,misclassified_bkl_as_mel
+IL_9641430,ISIC_0033925,mel,histopathology,65.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0033925.jpg,test,mel,vasc,0.92714626,misclassified_mel_as_vasc
+IL_0432586,ISIC_0033943,nv,histopathology,70.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0033943.jpg,test,nv,bkl,0.48528087,misclassified_nv_as_bkl
+IL_1075740,ISIC_0033977,mel,histopathology,70.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0033977.jpg,test,mel,nv,0.9280816,misclassified_mel_as_nv
+IL_6331413,ISIC_0033992,nv,histopathology,25.0,female,Upper extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0033992.jpg,test,nv,bkl,0.68999344,misclassified_nv_as_bkl
+IL_1075740,ISIC_0034002,mel,histopathology,70.0,female,Upper extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0034002.jpg,test,mel,nv,0.9163839,misclassified_mel_as_nv
+IL_0041758,ISIC_0034107,mel,histopathology,40.0,female,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0034107.jpg,test,mel,nv,0.65650004,misclassified_mel_as_nv
+IL_8079402,ISIC_0034140,mel,histopathology,70.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0034140.jpg,test,mel,bcc,0.80812055,misclassified_mel_as_bcc
+IL_7361410,ISIC_0034144,nv,histopathology,40.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0034144.jpg,test,nv,mel,0.90505207,misclassified_nv_as_mel
+IL_4987655,ISIC_0034173,mel,histopathology,75.0,male,Head and neck,mel,data/raw/HAM10000_images_part_2/ISIC_0034173.jpg,test,mel,nv,0.31584865,misclassified_mel_as_nv
+IL_4693876,ISIC_0034199,nv,histopathology,45.0,female,Lower extremity,nv,data/raw/HAM10000_images_part_2/ISIC_0034199.jpg,test,nv,mel,0.72289205,misclassified_nv_as_mel
+IL_3295228,ISIC_0034204,nv,histopathology,45.0,male,Trunk,nv,data/raw/HAM10000_images_part_2/ISIC_0034204.jpg,test,nv,mel,0.61859787,misclassified_nv_as_mel
+IL_8079402,ISIC_0034256,mel,histopathology,70.0,male,Trunk,mel,data/raw/HAM10000_images_part_2/ISIC_0034256.jpg,test,mel,bcc,0.95385563,misclassified_mel_as_bcc
+IL_8229395,ISIC_0034317,mel,histopathology,70.0,female,Lower extremity,mel,data/raw/HAM10000_images_part_2/ISIC_0034317.jpg,test,mel,nv,0.92663276,misclassified_mel_as_nv

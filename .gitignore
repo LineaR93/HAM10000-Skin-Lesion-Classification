@@ -1,0 +1,34 @@
+# Local dataset files are not committed.
+data/raw/
+
+# Final evaluation artifacts in outputs/ are intentionally committed.
+# HOG validation-only artifacts are reproducible intermediate files.
+outputs/metrics/hog_svm_7class_metrics.json
+outputs/figures/hog_svm_7class_confusion_matrix.png
+
+# Training runs and caches.
+runs/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+
+# Temporary artifacts.
+tmp/
+
+# Virtual environments.
+.venv/
+venv/
+env/
+
+# Large trained model artifacts.
+# Keep only the final exam demo weights in Git.
+models/*.pth
+models/*.pt
+models/*.joblib
+!models/README.md
+!models/resnet18_ham10000_7class.pth
+!models/hog_svm_7class.joblib
+
+# OS and editor artifacts.
+.DS_Store
+Thumbs.db

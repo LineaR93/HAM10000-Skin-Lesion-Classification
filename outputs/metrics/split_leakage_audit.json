@@ -1,0 +1,7 @@
+{
+  "source_file": "outputs/metrics/splits.csv",
+  "group_column": "lesion_id",
+  "total_lesion_groups": 7470,
+  "shared_groups_across_splits": 0,
+  "check": "Each lesion_id must appear in exactly one split."
+}

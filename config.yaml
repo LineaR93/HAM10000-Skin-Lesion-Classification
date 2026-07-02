@@ -1,0 +1,59 @@
+project:
+  name: HAM10000 Skin Lesion Classification
+  task: multiclass_image_classification
+  target_labels:
+    - akiec
+    - bcc
+    - bkl
+    - df
+    - mel
+    - nv
+    - vasc
+
+data:
+  metadata: data/raw/HAM10000_metadata.csv
+  image_dirs:
+    - data/raw/HAM10000_images_part_1
+    - data/raw/HAM10000_images_part_2
+  split_file: outputs/metrics/splits.csv
+  split_policy: group_aware_by_lesion_id
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15
+
+training:
+  random_state: 42
+  image_size: 224
+  batch_size: 64
+  epochs: 100
+  device: auto
+  classical_model: HOG_CLAHE_linear_SVM
+  deep_model: ResNet18_transfer_learning
+  resnet_imbalance_strategy: balanced_sampler
+  resnet_augmentation: strong
+  resnet_scheduler: onecycle
+  resnet_learning_rate: 0.0003
+  resnet_weight_decay: 0.0001
+  resnet_label_smoothing: 0.05
+  resnet_patience: 18
+  optional_resnet_strategies:
+    - weighted_loss
+    - focal_loss
+  checkpoint_selection: validation_macro_f1
+
+artifacts:
+  hog_model: models/hog_svm_7class.joblib
+  resnet_model: models/resnet18_ham10000_7class.pth
+  comparison_csv: outputs/metrics/model_comparison_7class.csv
+  technical_report: docs/technical_analysis.pdf
+
+evaluation:
+  primary_metrics:
+    - macro_f1
+    - balanced_accuracy
+    - macro_ovr_auc
+  secondary_metrics:
+    - accuracy
+    - weighted_f1
+    - confusion_matrix
+  selected_model: ResNet18
